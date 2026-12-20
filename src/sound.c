@@ -15,7 +15,7 @@
  */
 #include "sound.h"
 
-static SOUNDEFFECT game_sounds[N_SFX] = {
+static const SOUNDEFFECT game_sounds[N_SFX] = {
  /*      Ch Len Rpt  Tone   Step  TSpd OWB  TLo    THi   Vol VS VSpd OWB VLo VHi */
  /* 1 LIGHT  */ { 1,  6, 0, 0x0180,0x0001,8,0, 0x0180,0x0190, 13,2,2,0,0,15 },
  /* 2 GO     */ { 1, 14, 0, 0x00C0,0x0001,8,0, 0x00C0,0x00D0, 15,1,2,0,0,15 },

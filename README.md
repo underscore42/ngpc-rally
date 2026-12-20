@@ -2,7 +2,7 @@
 
 A time-trial rally game for the Neo Geo Pocket Color. Original IP by Studio So Not Kansai.
 
-**Status:** first NGPC build. It is checked on the PC harness (`tools/sim`) but not yet built with cc900 or run in Mednafen or on hardware.
+**Status:** builds with cc900 and runs in Mednafen (December 2026). Not yet tested on hardware.
 
 ![contact](screenshots/contact.png)
 
